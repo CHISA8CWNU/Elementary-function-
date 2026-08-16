@@ -1,0 +1,225 @@
+\subsection{指数函数}
+
+\textbf{定义20} (指数函数). 形如 $y = f(x) = a^x$ ($a > 0$, $a \neq 1$ 为实常数) 的函数称为\textbf{指数函数}.
+
+\textbf{事实3}. 请注意，形如 $y = k a^x$，且 $k \neq 1$ 时，这个函数不是指数函数！如 $y = 2 \cdot 3^x$.
+
+指数函数有一些性质与 $a$ 无关，比如所有指数函数都过定点 $(0, 1)$，所有指数函数都恒大于 $0$。但当 $0 < a < 1$ 和 $a > 1$ 时，指数函数表现出很多不同的性质，下面对两种情况情况学习指数函数的图像及相关性质。
+
+\subsection{指数函数 $y = a^x$ ($0 < a < 1$) 的性质}
+
+自然定义域：$\mathbb{R}$。
+
+值域：$(0, +\infty)$。
+
+单调性：在 $\mathbb{R}$ 上单调递增。
+
+奇偶性：非奇非偶函数。
+
+最值：在自然定义域内，无最大值最小值(但是 $x$ 趋于负无穷时函数值无限趋近于 $0$，换言之以 $x$ 轴作为渐近线)。
+
+周期性：无。
+
+\subsection{指数函数 $y = a^x$ ($a > 1$) 的性质}
+
+自然定义域：$\mathbb{R}$。
+
+值域：$(0, +\infty)$。
+
+单调性：在 $\mathbb{R}$ 上单调递减。
+
+奇偶性：非奇非偶函数。
+
+最值：在自然定义域内，无最大值最小值(但是 $x$ 趋于正无穷时函数值无限趋近于 $0$，换言之以 $x$ 轴作为渐近线)。
+
+周期性：无。
+
+\subsection{指数函数综合运用}
+
+一些简单的例子：
+
+\textbf{例31}. 已知函数 $f(x) = 2^x - 2^{-x}$。
+\begin{enumerate}
+\item[(1)] 判断函数 $f(x)$ 的单调性并用定义给出证明。
+\item[(2)] 解不等式 $f(x) < \dfrac{\sqrt{2}}{2}$。
+\item[(3)] 若关于 $x$ 的方程 $f(x) = m \cdot 2^x - 2^{1-x} - \dfrac{4}{3}m$ 只有一个实根，求实数 $m$ 的取值范围。
+\end{enumerate}
+
+\textbf{答案19}. (1) $f(x)$ 在 $\mathbb{R}$ 上单调递增，证明略 (2) $\left(-\infty, \dfrac{1}{2}\right)$ (3) $\{-3\} \cup (1, +\infty)$
+
+\subsection{不同指数函数在同一坐标系中图像的辨别}
+
+当多个指数函数出现在同一坐标系中，我们如何区别它们的图像？实际上，只需要作直线 $x = 1$，观察直线与几个指数函数图像的交点，其纵坐标正好就是指数函数 $a^x$ 中的参数 $a$。因此，通过比较纵坐标，就可以区分不同的指数函数。
+
+\subsection{对数}
+
+在引进对数函数之前，我们须先引入\textbf{对数}这一概念。
+
+\textbf{定义21} (对数). 一般地，如果 $a^x = N$ ($a > 0$, $a \neq 1$)，那么数 $x$ 叫做以 $a$ 为底 $N$ 的对数，记作 $x = \log_a N$。其中 $a$ 叫做对数的底数，$N$ 叫做真数。
+
+\textbf{注}. 特别地，以 $10$ 为底的对数叫做\textbf{常用对数}，并记为 $\lg N$；以无理数 $e$ ($e = 2.71828\dots$) 为底的对数叫做\textbf{自然对数}，并记为 $\ln N$。
+
+\textbf{注}. $0$ 没有对数，在实数范围内，负数没有对数(即 $N > 0$)。
+
+\textbf{例32}. 在 $N = \log_{5-x}(x-2)$ 中，实数 $x$ 的取值范围是？
+
+\subsection{对数的运算}
+
+我们不加证明地给出对数的相关运算法则。
+
+\textbf{命题}. 如果 $a > 0, a \neq 1$，$M, N, b, c > 0$，那么
+\begin{enumerate}
+\item[(1)] $\log_a(MN) = \log_a M + \log_a N$
+\item[(2)] $\log_a\left(\dfrac{M}{N}\right) = \log_a M - \log_a N$
+\item[(3)] $\log_a M^n = n \log_a M$
+\item[(4)] $\log_a \sqrt[n]{M} = \dfrac{1}{n} \log_a M$
+\item[(5)] $\log_{a^n} b^m = \dfrac{m}{n} \log_a b$
+\item[(6)] (换底公式) $\dfrac{\log_a c}{\log_a b} = \log_b c$，也即 $\log_a b \cdot \log_b c = \log_a c$
+\item[(7)] $a^{\log_a N} = N$，$\log_a a^N = N$。
+\end{enumerate}
+
+一些简单的例子：
+
+\textbf{例33}. 计算 $(\lg 5)^2 + \lg 2 \lg 5 + \lg 20$。
+
+\textbf{答案20}. $2$
+
+\subsection{对数函数}
+
+\textbf{定义22} (对数函数). 形如 $y = f(x) = \log_a x$ ($a > 0, a \neq 1$ 为实常数) 的函数称为\textbf{对数函数}。
+
+\textbf{事实4}. 请注意，形如 $y = k \log_a x$，且 $k \neq 1$ 时，这个函数不是对数函数！如 $y = 2 \log_3 x$。
+
+对数函数有一些性质与 $a$ 无关，比如所有对数函数都过定点 $(1, 0)$，所有对数函数定义域都大于 $0$。但当 $0 < a < 1$ 和 $a > 1$ 时，对数函数表现出不同的性质，下面对两种情况情况学习对数函数的图像及相关性质。
+
+\subsection{对数函数 $y = \log_a x$ ($0 < a < 1$) 的性质}
+
+自然定义域：$(0, +\infty)$。
+
+值域：$\mathbb{R}$。
+
+单调性：在 $(0, +\infty)$ 上单调递增。
+
+奇偶性：非奇非偶函数。
+
+最值：在自然定义域内，无最大值最小值(但是 $x$ 趋于 $0$ 时函数值无限趋近于负无穷，换言之以 $y$ 轴作为渐近线)。
+
+周期性：无。
+
+\subsection{对数函数 $y = \log_a x$ ($a > 1$) 的性质}
+
+自然定义域：$(0, +\infty)$。
+
+值域：$\mathbb{R}$。
+
+单调性：在 $(0, +\infty)$ 上单调递减。
+
+奇偶性：非奇非偶函数。
+
+最值：在自然定义域内，无最大值最小值(但是 $x$ 趋于 $0$ 时函数值无限趋近于正无穷，换言之以 $y$ 轴作为渐近线)。
+
+周期性：无。
+
+\subsection{对数函数综合运用}
+
+一些简单的例子：
+
+\textbf{例34}. 已知函数 $\lg(x^2 + ax + 1)$ 的定义域为 $\mathbb{R}$，求参数 $a$ 的取值范围。
+
+\textbf{答案21}. $(-2, 2)$
+
+\textbf{例35}. 已知函数 $\lg(x^2 + ax + 1)$ 的值域为 $\mathbb{R}$，求参数 $a$ 的取值范围。
+
+\textbf{答案22}. $(-\infty, -2] \cup [2, +\infty)$
+
+\subsection{不同对数函数在同一坐标系中图像的辨别}
+
+当多个对数函数出现在同一坐标系中，我们如何区别它们的图像？实际上，只需要作直线 $y = 1$，观察直线与几个对数函数图像的交点，其横坐标正好就是对数函数 $\log_a x$ 中的参数 $a$。因此，通过比较横坐标，就可以区分不同的对数函数。
+
+\textbf{注}. 事实上，参数 $a$ 相同时，指数函数 $y = a^x$ 与对数函数 $y = \log_a x$ 的图像关于直线 $y = x$ 对称(我们称它们互为\textbf{反函数})。所以自然地，你会看到指数函数和对数函数的学习有一些类似的地方。
+
+\subsection{指数函数、对数函数在比较大小中的应用}
+
+我们可以看到，灵活运用指数函数和对数函数的图像，以及指数和对数的一些性质就可以巧妙比较指数、对数的大小。我们来做一些练习：
+
+\textbf{例36}. 试判断下面式子的大小关系：
+\begin{enumerate}
+\item[(1)] $e^{0.8}, 2.4$
+\item[(2)] $a = 3^{0.2}, b = \log_6 4, c = \log_3 2$
+\item[(3)] $a, b, c$ 分别满足 $2^a = \log_{\frac{1}{2}} a$，$\left(\dfrac{1}{2}\right)^b = \log_{\frac{1}{2}} b$，$\left(\dfrac{1}{2}\right)^c = \log_2 c$
+\end{enumerate}
+
+\textbf{答案23}. (1) $e^{0.8} < 2.4$ \quad (2) $c < b < a$ \quad (3) $a < b < c$
+
+\subsection{三角函数}
+
+三角函数，只讲解其中三种：$\sin(x), \cos(x), \tan(x)$。遗憾的是，此部分内容确实太多，课时过少无法讲解了。
+
+一道有一定难度的思考题，大家学习了三角函数之后有兴趣可以自己去研究。
+
+\textbf{例37}. 求 $\tan\left(\dfrac{\pi}{14}\right) \cdot \tan\left(\dfrac{3\pi}{14}\right) \cdot \tan\left(\dfrac{5\pi}{14}\right)$。
+
+\textbf{答案24}. $\dfrac{\sqrt{7}}{7}$
+
+\subsection{换元法解决函数问题}
+
+一些简单的例子：
+
+\textbf{例38}. 已知函数 $f(x) = x^2 - 2x + a\left(e^{x-1} + e^{-x+1}\right)$ 有唯一零点，则 $a = (\quad)$
+
+\textbf{答案25}. $\dfrac{1}{2}$
+
+\textbf{例39}. 已知 $f\left(x + \dfrac{1}{x}\right) = x^3 + \dfrac{1}{x^3}$，则 $f(3) = (\quad)$
+
+\textbf{答案26}. $18$
+
+\subsection{任意、存在、恒成立问题}
+
+假定 $f(x)$ 的定义域为 $D_1$，$g(x)$ 的定义域为 $D_2$，我们有如下命题：
+
+\textbf{命题}. 
+\begin{enumerate}
+\item[(1)] $\forall x_1 \in D_1, \forall x_2 \in D_2$，恒有 $f(x_1) \leqslant g(x_2) \iff \max\limits_{x \in D_1} f(x) \leqslant \min\limits_{x \in D_2} g(x)$。
+\item[(2)] $\forall x_1 \in D_1, \exists x_2 \in D_2$，使得 $f(x_1) \leqslant g(x_2) \iff \max\limits_{x \in D_1} f(x) \leqslant \max\limits_{x \in D_2} g(x)$。
+\item[(3)] $\forall x_2 \in D_2, \exists x_1 \in D_1$，使得 $f(x_1) \leqslant g(x_2) \iff \min\limits_{x \in D_1} f(x) \leqslant \min\limits_{x \in D_2} g(x)$。
+\item[(4)] $\exists x_1 \in D_1, \exists x_2 \in D_2$，使得 $f(x_1) \leqslant g(x_2) \iff \min\limits_{x \in D_1} f(x) \leqslant \max\limits_{x \in D_2} g(x)$。
+\end{enumerate}
+
+\textbf{例40}. 已知函数 $f(x) = 3x^2 + 2x - a^2 - 2a$，$g(x) = \dfrac{19}{6}x - \dfrac{1}{3}$，若对任意 $x_1 \in [-1, 1]$，总存在 $x_2 \in [0, 2]$，使得 $f(x_1) = g(x_2)$ 成立，求实数 $a$ 的取值范围。
+
+\textbf{答案27}. $[-2, 0]$
+
+\textbf{例41}. 已知不等式 $\dfrac{1}{n+1} + \dfrac{1}{n+2} + \dots + \dfrac{1}{2n} > \dfrac{1}{12}\log_a(a-1) + \dfrac{2}{3}$ 对一切大于 $1$ 的自然数 $n$ 都成立，求实数 $a$ 的取值范围。
+
+\textbf{答案28}. $\left(1, \dfrac{1+\sqrt{5}}{2}\right)$
+
+\subsection{函数的复合}
+
+\textbf{定义23}. 设 $X, U_1, U_2, Y$ 为实数集，现设有如下两个映射：
+\[
+\begin{array}{rcl}
+g: X & \to & U_1 \\
+x & \mapsto & u = g(x)
+\end{array}
+\qquad
+\begin{array}{rcl}
+f: U_2 & \to & Y \\
+u & \mapsto & y = f(u)
+\end{array}
+\]
+如果 $g(x)$ 的值域 $R_g$ 含于 $f(u)$ 的定义域 $U_2$，那就可以构造出一个新的对应关系
+\[
+\begin{array}{rcl}
+f \circ g: X & \to & Y \\
+x & \mapsto & y = f(g(x))
+\end{array}
+\]
+这个映射称为 $f$ 和 $g$ 的\textbf{复合函数}。
+
+\subsection{反函数}
+
+\textbf{定义24}. 一般来说，设函数 $y = f(x)$ ($x \in D$) 的定义域是 $D$，值域是 $f(D)$。若存在函数 $g(y)$ 使得对于 $f(D)$ 中每一个 $y$，在 $D$ 中有且仅有一个 $x$ 使得 $g(y) = x$，这样的函数 $x = g(y)$ ($y \in f(D)$) 叫做函数 $y = f(x)$ ($x \in A$) 的反函数，记作 $x = f^{-1}(y)$。反函数的定义域、值域分别是函数 $y = f(x)$ 的值域、定义域。
+
+\textbf{注}. 习惯上我们用 $x$ 来表示自变量，用 $y$ 来表示因变量，于是函数 $y = f(x)$ 的反函数通常写为 $y = f^{-1}(x)$。图像上看，函数与其反函数图像关于直线 $y = x$ 对称。
+
+\textbf{例42}. 指数函数 $y = a^x$ 和对数函数 $y = \log_a x$ 互为反函数。

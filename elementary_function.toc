@@ -1,0 +1,76 @@
+\contentsline {section}{\numberline {1}简介}{4}{}%
+\contentsline {section}{\numberline {2}集合论}{4}{}%
+\contentsline {subsection}{\numberline {2.1}集合论知识回顾}{4}{}%
+\contentsline {section}{\numberline {3}映射与函数}{4}{}%
+\contentsline {subsection}{\numberline {3.1}映射}{4}{}%
+\contentsline {subsection}{\numberline {3.2}函数}{5}{}%
+\contentsline {subsection}{\numberline {3.3}开区间、闭区间、半开半闭区间}{5}{}%
+\contentsline {section}{\numberline {4}函数的基本性质}{6}{}%
+\contentsline {subsection}{\numberline {4.1}函数的基本性质}{6}{}%
+\contentsline {subsection}{\numberline {4.2}函数三要素的确定}{6}{}%
+\contentsline {subsection}{\numberline {4.3}函数的定义域}{6}{}%
+\contentsline {subsection}{\numberline {4.4}函数的值域}{7}{}%
+\contentsline {subsection}{\numberline {4.5}函数的表示法}{7}{}%
+\contentsline {subsection}{\numberline {4.6}解析法表示函数(函数的分段表示)}{7}{}%
+\contentsline {subsection}{\numberline {4.7}解析法表示函数(函数的参数表示)}{8}{}%
+\contentsline {subsection}{\numberline {4.8}用待定系数、配凑、换元、解方程组等方法求函数解析式}{8}{}%
+\contentsline {subsection}{\numberline {4.9}待定系数法求函数解析式}{8}{}%
+\contentsline {subsection}{\numberline {4.10}列表法表示函数}{9}{}%
+\contentsline {subsection}{\numberline {4.11}图像法表示函数}{9}{}%
+\contentsline {subsection}{\numberline {4.12}函数的单调性}{9}{}%
+\contentsline {subsection}{\numberline {4.13}函数的周期性}{10}{}%
+\contentsline {subsection}{\numberline {4.14}函数的最大值与最小值}{11}{}%
+\contentsline {subsection}{\numberline {4.15}函数的奇偶性}{12}{}%
+\contentsline {subsection}{\numberline {4.16}函数零点的定义、零点存在性定理}{12}{}%
+\contentsline {subsection}{\numberline {4.17}利用零点定理判断函数零点所在区间}{12}{}%
+\contentsline {subsection}{\numberline {4.18}函数图像的平移、对称、局部翻折和伸缩}{13}{}%
+\contentsline {section}{\numberline {5}基本初等函数}{14}{}%
+\contentsline {subsection}{\numberline {5.1}基本初等函数}{14}{}%
+\contentsline {subsection}{\numberline {5.2}常数函数}{14}{}%
+\contentsline {subsection}{\numberline {5.3}幂函数}{14}{}%
+\contentsline {subsection}{\numberline {5.4}幂函数$y=x^\mitalpha (\mitalpha <0)$的性质}{14}{}%
+\contentsline {subsection}{\numberline {5.5}幂函数$y=x^\mitalpha (\mitalpha =0)$的性质}{14}{}%
+\contentsline {subsection}{\numberline {5.6}幂函数$y=x^\mitalpha (0<\mitalpha <1)$的性质}{15}{}%
+\contentsline {subsection}{\numberline {5.7}幂函数$y=x^\mitalpha (\mitalpha \geqslant 1)$的性质}{15}{}%
+\contentsline {subsection}{\numberline {5.8}指数}{16}{}%
+\contentsline {subsection}{\numberline {5.9}指数（一些注意点）}{16}{}%
+\contentsline {subsection}{\numberline {5.10}指数的运算法则}{16}{}%
+\contentsline {subsection}{\numberline {5.11}无理数指数幂及其运算性质}{16}{}%
+\contentsline {subsection}{\numberline {5.12}指数函数}{17}{}%
+\contentsline {subsection}{\numberline {5.13}指数函数 $y = a^x$ ($0 < a < 1$) 的性质}{17}{}%
+\contentsline {subsection}{\numberline {5.14}指数函数 $y = a^x$ ($a > 1$) 的性质}{17}{}%
+\contentsline {subsection}{\numberline {5.15}指数函数综合运用}{17}{}%
+\contentsline {subsection}{\numberline {5.16}不同指数函数在同一坐标系中图像的辨别}{18}{}%
+\contentsline {subsection}{\numberline {5.17}对数}{18}{}%
+\contentsline {subsection}{\numberline {5.18}对数的运算}{18}{}%
+\contentsline {subsection}{\numberline {5.19}对数函数}{18}{}%
+\contentsline {subsection}{\numberline {5.20}对数函数 $y = \log _a x$ ($0 < a < 1$) 的性质}{19}{}%
+\contentsline {subsection}{\numberline {5.21}对数函数 $y = \log _a x$ ($a > 1$) 的性质}{19}{}%
+\contentsline {subsection}{\numberline {5.22}对数函数综合运用}{19}{}%
+\contentsline {subsection}{\numberline {5.23}不同对数函数在同一坐标系中图像的辨别}{19}{}%
+\contentsline {subsection}{\numberline {5.24}指数函数、对数函数在比较大小中的应用}{19}{}%
+\contentsline {subsection}{\numberline {5.25}三角函数}{20}{}%
+\contentsline {subsection}{\numberline {5.26}换元法解决函数问题}{20}{}%
+\contentsline {subsection}{\numberline {5.27}任意、存在、恒成立问题}{20}{}%
+\contentsline {subsection}{\numberline {5.28}函数的复合}{21}{}%
+\contentsline {subsection}{\numberline {5.29}反函数}{21}{}%
+\contentsline {section}{\numberline {6}初等函数}{21}{}%
+\contentsline {subsection}{\numberline {6.1}初等函数}{21}{}%
+\contentsline {subsection}{\numberline {6.2}反比例函数 $f(x) = \frac {k}{x}(k \neq 0)$}{21}{}%
+\contentsline {subsection}{\numberline {6.3}反比例函数 $f(x) = \frac {k}{x}(k \neq 0)$ 通过平移、伸缩变换得到的初等函数}{22}{}%
+\contentsline {subsection}{\numberline {6.4}对初等函数 $f(x) = \frac {c}{ax+b} + d(a.c \neq 0)$ 性质的研究}{22}{}%
+\contentsline {subsection}{\numberline {6.5}"对勾函数" $f(x) = bx + \frac {k}{x}(b.k > 0)$}{23}{}%
+\contentsline {subsection}{\numberline {6.6}函数 $f(x) = x - \frac {k}{x}(k > 0)$}{23}{}%
+\contentsline {subsection}{\numberline {6.7}有理函数 $f(x) = \frac {P(x)}{Q(x)}(P(x).Q(x)$为一次函数或二次函数$)$}{24}{}%
+\contentsline {subsection}{\numberline {6.8}有理函数 $f(x) = \frac {P(x)}{Q(x)}(P(x).Q(x)$都为一次函数$)$}{24}{}%
+\contentsline {subsection}{\numberline {6.9}有理函数$f(x)=\frac {P(x)}{Q(x)}$($P(x),Q(x)$分别为二次、一次函数)}{24}{}%
+\contentsline {subsection}{\numberline {6.10}有理函数$f(x)=\frac {P(x)}{Q(x)}$($P(x),Q(x)$分别为一次、二次函数)}{24}{}%
+\contentsline {subsection}{\numberline {6.11}有理函数$f(x)=\frac {P(x)}{Q(x)}$($P(x),Q(x)$都为二次函数)}{25}{}%
+\contentsline {section}{\numberline {7}带参数的函数问题，任意、存在、恒成立问题(综合运用)}{25}{}%
+\contentsline {subsection}{\numberline {7.1}带参数的函数讨论问题}{25}{}%
+\contentsline {subsection}{\numberline {7.2}求参数范围问题：定义域、值域、单调性、奇偶性与参数}{25}{}%
+\contentsline {subsection}{\numberline {7.3}抽象函数问题}{25}{}%
+\contentsline {subsection}{\numberline {7.4}函数不等式：综合运用}{26}{}%
+\contentsline {subsection}{\numberline {7.5}函数阶的比较(不同函数增长快慢的差异)}{26}{}%
+\contentsline {subsection}{\numberline {7.6}函数零点个数求参数范围问题}{26}{}%
+\contentsline {subsection}{\numberline {7.7}复合函数零点问题}{26}{}%
